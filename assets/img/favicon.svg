@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- a small black record with a rosé label reading "bd" -->
-  <circle cx="32" cy="32" r="31" fill="#141414"/>
-  <g fill="none" stroke="#3a3a3a" stroke-width="1">
-    <circle cx="32" cy="32" r="27"/>
-    <circle cx="32" cy="32" r="23.5"/>
+  <!-- a black record filling the whole icon, wine label reading "bd" -->
+  <circle cx="32" cy="32" r="32" fill="#141414"/>
+  <g fill="none" stroke="#3a3a3a" stroke-width="1.2">
+    <circle cx="32" cy="32" r="28"/>
+    <circle cx="32" cy="32" r="24"/>
   </g>
-  <path d="M12 19 A24 24 0 0 1 30 8.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity=".22"/>
-  <circle cx="32" cy="32" r="15.5" fill="#efcdc8"/>
-  <text x="32" y="37" text-anchor="middle" font-family="Menlo, 'Space Mono', monospace" font-weight="700" font-size="14" letter-spacing="-0.5" fill="#6b1d2a">bd</text>
+  <path d="M9 19 A26 26 0 0 1 29 6.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" opacity=".2"/>
+  <circle cx="32" cy="32" r="17" fill="#6b1d2a"/>
+  <text x="32" y="38" text-anchor="middle" font-family="Menlo, 'Space Mono', monospace" font-weight="700" font-size="16" letter-spacing="-0.5" fill="#efcdc8">bd</text>
 </svg>
