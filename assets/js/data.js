@@ -260,41 +260,63 @@ window.SITE = {
        optional `points` (duties, en/de lists) and `projects` (selected work). */
     experience: [
       { years: "2026 —", title: "What Tempo?", role: { en: "Creator & Producer", de: "Creator & Producer" }, place: "Berlin",
-        en: "Exhibition and listening-session series, curated by Lory Stefl. Ep.01 with nine artists.", de: "Ausstellungs- und Listening-Session-Reihe, kuratiert von Lory Stefl. Ep.01 mit neun Artists." },
+        en: "Conceived and produce a Berlin series pairing a mini exhibition with a listening session. Ep.01: nine artists, curated by Lory Stefl; I own concept, partners, budget and production.",
+        de: "Konzipiert und produziert: eine Berliner Reihe aus Mini-Ausstellung und Listening-Session. Ep.01: neun Artists, kuratiert von Lory Stefl; Konzept, Partner, Budget und Produktion liegen bei mir." },
       { years: "2022 — 2026", title: "KOF Project", role: { en: "Founder / Creative Director", de: "Gründer / Creative Director" }, place: "Istanbul",
-        en: "Istanbul’s first independent electronic music platform, run with my team for four years.", de: "Istanbuls erste unabhängige Plattform für elektronische Musik, vier Jahre lang mit meinem Team geführt." ,
+        en: "Founded and led Istanbul’s first independent electronic music platform for four years: strategy, team, partnerships and P&L.",
+        de: "Istanbuls erste unabhängige Plattform für elektronische Musik gegründet und vier Jahre geleitet: Strategie, Team, Partnerschaften und Budgetverantwortung." ,
         points: {
           en: [
-            "Built and led the team: artist booking, video and concept production, events",
-            "Curated and managed 300+ artists; recorded and published 266 one-hour sets on YouTube, an archive of the city’s electronic scene",
-            "Brought in Olmeca (Pernod Ricard) as main sponsor for 2025 via The Others Agency: a monthly partnership with 20+ DJ sets booked for sponsored events",
-            "Produced the three-part Mahalle Mix series for Olmeca end to end, on a budget of €50K+: concept, crew, locations, artists and delivery",
-            "Bookings, video production and commercial events for brands including Olmeca, Ballantine’s and Efes; DJ curation for Soho House Istanbul and Grand Hyatt",
-            "Ran event formats: the KOF stage at Istanbul Coffee Festival, in-store sessions at Analog Kültür, the Sıra Nights series and the first KOF night in Berlin",
-            "Owned budgets, artist fees, contracts and timelines from pitch to delivery"
+            "Secured Olmeca (Pernod Ricard) as 2025 main sponsor via The Others Agency and ran the partnership monthly: 20+ DJ sets booked and delivered for sponsored events",
+            "Executive-produced the three-part Mahalle Mix series for Olmeca, €50K+: concept, crew, locations, artists and delivery under one budget",
+            "Built and led the team across booking, video, concept and events; set priorities, hired freelancers and signed off every release",
+            "Curated and managed 300+ artists; built a 266-set YouTube archive that became the reference for the city’s electronic scene",
+            "Delivered bookings, video and commercial events for Olmeca, Ballantine’s and Efes; DJ curation for Soho House Istanbul and Grand Hyatt",
+            "Launched formats with partners: KOF stage at Istanbul Coffee Festival, in-store sessions at Analog Kültür, Sıra Nights, and the first KOF night in Berlin",
+            "Full commercial ownership: pitches, budgets, artist fees, contracts and timelines"
           ],
           de: [
-            "Team aufgebaut und geleitet: Artist-Booking, Video- und Konzeptproduktion, Events",
-            "300+ Artists kuratiert und betreut; 266 einstündige Sets aufgenommen und auf YouTube veröffentlicht, ein Archiv der elektronischen Szene der Stadt",
-            "Olmeca (Pernod Ricard) über The Others Agency als Hauptsponsor 2025 gewonnen: monatliche Partnerschaft mit 20+ gebuchten DJ-Sets für Sponsoren-Events",
-            "Die dreiteilige Mahalle-Mix-Serie für Olmeca komplett produziert, Budget €50K+: Konzept, Crew, Locations, Artists und Abgabe",
-            "Bookings, Videoproduktion und Commercial Events für Marken wie Olmeca, Ballantine’s und Efes; DJ-Kuration für Soho House Istanbul und Grand Hyatt",
-            "Eventformate umgesetzt: die KOF-Bühne beim Istanbul Coffee Festival, In-Store-Sessions bei Analog Kültür, die Reihe Sıra Nights und die erste KOF-Nacht in Berlin",
-            "Verantwortlich für Budgets, Artist-Gagen, Verträge und Zeitpläne vom Pitch bis zur Abgabe"
+            "Olmeca (Pernod Ricard) über The Others Agency als Hauptsponsor 2025 gewonnen und die Partnerschaft monatlich geführt: 20+ DJ-Sets für Sponsoren-Events gebucht und umgesetzt",
+            "Die dreiteilige Mahalle-Mix-Serie für Olmeca als Executive Producer verantwortet, €50K+: Konzept, Crew, Locations, Artists und Abgabe in einem Budget",
+            "Team für Booking, Video, Konzept und Events aufgebaut und geleitet; Prioritäten gesetzt, Freelancer engagiert, jede Veröffentlichung freigegeben",
+            "300+ Artists kuratiert und betreut; ein Archiv aus 266 Sets auf YouTube aufgebaut, die Referenz für die elektronische Szene der Stadt",
+            "Bookings, Video und Commercial Events für Olmeca, Ballantine’s und Efes umgesetzt; DJ-Kuration für Soho House Istanbul und Grand Hyatt",
+            "Formate mit Partnern gestartet: KOF-Bühne beim Istanbul Coffee Festival, In-Store-Sessions bei Analog Kültür, Sıra Nights und die erste KOF-Nacht in Berlin",
+            "Volle kaufmännische Verantwortung: Pitches, Budgets, Artist-Gagen, Verträge und Zeitpläne"
           ]
         } },
       { years: "2021 — 2026", title: "FOK Productions", role: { en: "Production Supervisor", de: "Production Supervisor" }, place: "Istanbul",
-        en: "Production company. Short films, documentaries, commercials, music videos and digital content, from proposal to delivery.", de: "Produktionsfirma. Kurzfilme, Dokumentarfilme, Werbespots, Musikvideos und digitale Inhalte, vom Angebot bis zur Abgabe.",
+        en: "Led productions end to end across short film, documentary, commercials, music videos and digital content, from first brief to final delivery.",
+        de: "Produktionen von Anfang bis Ende geleitet: Kurzfilm, Dokumentarfilm, Werbung, Musikvideos und digitale Inhalte, vom ersten Briefing bis zur finalen Abgabe.",
         points: {
-          en: ["Project planning and execution", "Preparing proposals and project files", "Building the right team and communicating with clients", "Delivering the project vision and keeping clients satisfied"],
-          de: ["Projektplanung und Umsetzung", "Angebote und Projektunterlagen erstellen", "Das richtige Team aufbauen, Kommunikation mit Kund*innen", "Die Projektvision umsetzen und Kund*innen zufriedenstellen"]
+          en: [
+            "Managed budgets up to €70K+ (Lifeline, documentary programme for LC Waikiki) and €30K+ (Ben-gi, award-winning short film)",
+            "Wrote the proposals, treatments and cost estimates behind agency pitches, mostly with Planner.Co, for Adidas, Philips, Decathlon and Mubi × Tuborg",
+            "Built and led a freelance crew for each production; owned schedule, logistics and on-set decisions",
+            "Single point of contact for agencies and clients from first call to final cut; Executive Producer on the Cavlas music video"
+          ],
+          de: [
+            "Budgets bis €70K+ (Lifeline, Dokumentarprogramm für LC Waikiki) und €30K+ (Ben-gi, preisgekrönter Kurzfilm) verantwortet",
+            "Angebote, Treatments und Kalkulationen für Agentur-Pitches erstellt, meist mit Planner.Co, für Adidas, Philips, Decathlon und Mubi × Tuborg",
+            "Für jede Produktion eine Freelance-Crew zusammengestellt und geführt; verantwortlich für Zeitplan, Logistik und Entscheidungen am Set",
+            "Zentraler Ansprechpartner für Agenturen und Kund*innen vom ersten Call bis zum finalen Schnitt; Executive Producer beim Musikvideo von Cavlas"
+          ]
         },
         projects: ["Ben-gi", "Lifeline", "Ozan Tekin — “Life Blooms In Concrete”", "Mubi × Tuborg", "Nivogo", "Philips", "Adidas × Beşiktaş", "Barbie × Toyzz Shop", "Decathlon", "Doğruluk Payı — “How to Calculate Unemployment?”", "Denebunu Awards"] },
       { years: "2019 — 2021", title: "Geometric Event Solutions", role: { en: "Project Manager", de: "Projektmanager" }, place: "Istanbul",
-        en: "Brand events and campaigns, from marketing plan to post-event review.", de: "Brand-Events und Kampagnen, vom Marketingplan bis zur Nachbereitung.",
+        en: "Owned brand events and campaigns from marketing plan to post-event report.",
+        de: "Brand-Events und Kampagnen verantwortet, vom Marketingplan bis zum Abschlussbericht.",
         points: {
-          en: ["Developed and executed detailed marketing plans", "Art direction and management of design processes", "Post-event reviews: successes, future improvements and follow-up communication"],
-          de: ["Detaillierte Marketingpläne entwickelt und umgesetzt", "Art Direction und Steuerung der Designprozesse", "Nachbereitung von Events: Erfolge, Verbesserungen und Follow-up-Kommunikation"]
+          en: [
+            "Ran brand activations and campaigns for clients including Nike, from plan and budget to on-site delivery",
+            "Directed art direction and design suppliers to brief, brand guidelines and deadline",
+            "Led post-event reviews with clients and turned the results into the next brief"
+          ],
+          de: [
+            "Brand-Aktivierungen und Kampagnen für Kunden wie Nike umgesetzt, von Plan und Budget bis zur Umsetzung vor Ort",
+            "Art Direction und Design-Dienstleister nach Briefing, Markenrichtlinien und Deadline gesteuert",
+            "Nachbereitung mit Kund*innen geleitet und die Ergebnisse in das nächste Briefing überführt"
+          ]
         },
         projects: ["Nike — Hope Alkazar × Esra Gülmen", "Blok Maçka", "Crossfingers × Piknik Works", "Calling Mag", "Chillout Festival"] }
     ],
