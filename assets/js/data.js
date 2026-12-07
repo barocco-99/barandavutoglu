@@ -148,7 +148,7 @@ window.SITE = {
       video: { poster: "media/barbie-toyzz/poster.jpg", preview: "media/barbie-toyzz/preview.mp4", src: "media/barbie-toyzz/full.mp4", vertical: true }
     },
     {
-      id: "decathlon", title: "Decathlon", series: "commercial",
+      id: "decathlon", title: "Decathlon in the City", series: "commercial",
       type: { en: "Brand campaign", de: "Markenkampagne" },
       role: "Production Supervisor",
       text: {
@@ -174,7 +174,7 @@ window.SITE = {
       video: { poster: "media/broken-reflections/poster.jpg", preview: "media/broken-reflections/preview.mp4", src: "media/broken-reflections/full.mp4" }
     },
     {
-      id: "decathlon-motion", title: "Decathlon — Motion", series: "motion",
+      id: "decathlon-motion", title: "Decathlon Limits", series: "motion",
       type: { en: "Motion / animation", de: "Motion / Animation" },
       role: "Production Supervisor",
       text: {
