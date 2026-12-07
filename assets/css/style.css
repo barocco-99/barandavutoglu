@@ -630,3 +630,6 @@ a.sheet__tab i { font-style: normal; margin-left: 8px; }
   .sheet .nb { white-space: normal; }
   .sheet { overflow-wrap: anywhere; }
 }
+/* name, top-left: same letterform as the Baroć logotype (Inter Tight, heavy, crushed tracking) */
+.side__name { font-family: var(--display); font-weight: 800; font-size: clamp(24px, 2vw, 32px); letter-spacing: -.055em; line-height: 1; }
+@media (max-width: 900px) { .side__name { font-size: 22px; } }
