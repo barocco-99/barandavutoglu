@@ -622,3 +622,10 @@ a.sheet__tab i { font-style: normal; margin-left: 8px; }
 @media (max-width: 900px) { .sheet__aside { justify-content: flex-start; } }
 
 @media print { .sheet__blk { break-inside: avoid; } .sheet__aside { justify-content: flex-start; } }
+/* phones: long project names may wrap, and grid columns never grow past the sheet */
+@media (max-width: 700px) {
+  .sheet__cols, .sheet__exp > li { grid-template-columns: minmax(0, 1fr); }
+  .sheet__exp .x, .sheet__aside { min-width: 0; }
+  .sheet .nb { white-space: normal; }
+  .sheet { overflow-wrap: anywhere; }
+}
