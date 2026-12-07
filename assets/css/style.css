@@ -199,7 +199,7 @@ h1, h2, h3, p, dl, dd, figure { margin: 0; }
 
 /* KOF */
 /* KOF logo: a mask painted in the site's wine, so it always matches the palette */
-.kof-h { --kh: clamp(44px, 5.6vw, 92px); display: flex; flex-wrap: wrap; align-items: flex-end; column-gap: .3em; row-gap: 10px; background: none !important; padding: 0; margin-bottom: calc(var(--kh) * .3); }
+.kof-h { --kh: calc(clamp(24px, 2.4vw, 38px) * .7);  /* "Project" = the size of every other section heading */ display: flex; flex-wrap: wrap; align-items: flex-end; column-gap: .3em; row-gap: 10px; background: none !important; padding: 0; margin-bottom: calc(var(--kh) * .3); }
 .kof-logo {
   display: block; height: var(--kh); aspect-ratio: 1200 / 444; background: var(--wine);
   -webkit-mask: url("../img/kof-logo.png") center / contain no-repeat; mask: url("../img/kof-logo.png") center / contain no-repeat;
@@ -429,7 +429,6 @@ html.no-scroll, html.no-scroll body { overflow: hidden; }
 }
 
 @media (max-width: 560px) {
-  .kof-h { --kh: 9.2vw; }  /* logo + "Project" stay on one line on phones */
   .kofv { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 68%; overflow-x: auto; scroll-snap-type: x mandatory; margin-right: calc(var(--g) * -1); padding-right: var(--g); scrollbar-width: none; }
   .kofv::-webkit-scrollbar { display: none; }
   .kofv li { scroll-snap-align: start; }
