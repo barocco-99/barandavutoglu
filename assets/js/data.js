@@ -394,7 +394,7 @@ window.SITE = {
     en: {
       "nav.info": "Info", "nav.work": "Work", "nav.kof": "KOF Project", "nav.now": "Now", "nav.cv": "CV", "nav.contact": "Contact", "nav.menu": "Menu", "nav.close": "Close",
       "intro.1": "Hey, it’s Baran, a Berlin-based",
-      "intro.2": "Creative Producer", "intro.3": "Project Manager", "intro.4": "Below is a selection of productions I was part of.", "intro.5": "A musical approach to every production.", "pass.band": "Crew · All areas",
+      "intro.2": "Creative Producer", "intro.3": "Project Manager", "intro.4": "Below is a selection of productions I was part of.", "intro.5": "Always ready for what’s not on the call sheet.", "pass.band": "Crew · All areas",
       "vinyl.hint": "tap for a track", "vinyl.lbl": "Baroć recommends", "vinyl.listen": "Listen", "vinyl.next": "another one", "vinyl.aria": "Record: get a song recommendation",
       "work.all": "All", "work.title": "Works", "work.reel": "Showreel", "work.view": "View project", "work.watch": "Watch on current site",
       "p.close": "Close", "p.back": "Back", "p.prev": "Prev", "p.next": "Next", "p.pending": "Video coming soon", "p.role": "Role", "p.type": "Format",
@@ -417,7 +417,7 @@ window.SITE = {
     de: {
       "nav.info": "Info", "nav.work": "Arbeiten", "nav.kof": "KOF Project", "nav.now": "Jetzt", "nav.cv": "CV", "nav.contact": "Kontakt", "nav.menu": "Menü", "nav.close": "Schließen",
       "intro.1": "Hey, ich bin Baran, in Berlin als",
-      "intro.2": "Creative Producer", "intro.3": "Projektmanager", "intro.4": "Unten eine Auswahl an Produktionen, an denen ich beteiligt war.", "intro.5": "Ein musikalischer Ansatz für jede Produktion.", "pass.band": "Crew · Alle Bereiche",
+      "intro.2": "Creative Producer", "intro.3": "Projektmanager", "intro.4": "Unten eine Auswahl an Produktionen, an denen ich beteiligt war.", "intro.5": "Immer bereit für das, was nicht im Drehplan steht.", "pass.band": "Crew · Alle Bereiche",
       "vinyl.hint": "tipp für einen Track", "vinyl.lbl": "Baroć empfiehlt", "vinyl.listen": "Anhören", "vinyl.next": "noch einer", "vinyl.aria": "Platte: Song-Empfehlung",
       "work.all": "Alle", "work.title": "Arbeiten", "work.reel": "Showreel", "work.view": "Projekt ansehen", "work.watch": "Auf der aktuellen Seite ansehen",
       "p.close": "Schließen", "p.back": "Zurück", "p.prev": "Vorheriges", "p.next": "Weiter", "p.pending": "Video folgt", "p.role": "Rolle", "p.type": "Format",
