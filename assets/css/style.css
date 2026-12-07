@@ -386,7 +386,7 @@ html.no-scroll, html.no-scroll body { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
-  .js [data-reveal], .js [data-rise], .js .wk, .js .side__body > *, .js .side__works li, .js .tw .c, .js .caret, .js .intro__punch, .js .intro__down { opacity: 1 !important; transform: none !important; }
+  .js [data-reveal], .js [data-rise], .js .wk, .js .side__body > *, .js .side__works li, .js .tw .c, .js .caret, .js .intro__down { opacity: 1 !important; transform: none !important; }
   .js [data-clip]::after { display: none !important; }
   .js [data-clip] img { transform: none !important; }
 }
@@ -596,12 +596,9 @@ html.no-scroll, html.no-scroll body { overflow: hidden; }
 .wk__meta { color: var(--wine); }
 
 /* intro: the punchline (mono, marker) and a quiet line that leads into the work */
-.intro__punch { margin: -.1em auto .1em; font: italic 400 clamp(14px, 1.05vw, 17px)/1.6 var(--mono); letter-spacing: .06em; color: var(--wine); text-wrap: balance; }
-.intro__punch::before { content: ""; display: block; width: 28px; height: 1px; margin: 0 auto 1.1em; background: currentColor; opacity: .5; }
-.js .intro__punch { opacity: 0; transform: translateY(6px); transition: opacity 1.2s var(--ease), transform 1.2s var(--ease); }
-.js .intro.is-typed .intro__punch { opacity: 1; transform: none; }
+.intro__punch { text-wrap: balance; }
 .intro__sel { font-weight: 400; font-size: 13px; letter-spacing: .08em; color: var(--muted); }
-.js .intro__sel { opacity: 0; transition: opacity 1s var(--ease) .5s; }
+.js .intro__sel { opacity: 0; transition: opacity 1s var(--ease) .2s; }
 .js .intro.is-typed .intro__sel { opacity: 1; }
 
 /* Showreel: a button opposite the Works title, opens a full-screen player */
