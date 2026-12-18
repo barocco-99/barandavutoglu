@@ -676,3 +676,18 @@ body { font-size: 15.5px; line-height: 1.6; letter-spacing: 0; }
   .now__flyer video { position: static; }
 }
 @media (max-width: 900px) { .now__flyer video { max-width: 360px; margin-left: 0; } }
+
+
+@media (min-width: 901px) { .now__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.tag.is-past { background: var(--line); color: var(--muted); }
+.rsvp { display: inline-flex; align-items: center; gap: 10px; height: 42px; padding: 0 18px; border-radius: 42px; background: var(--wine); color: var(--bg); font-size: 13px; font-weight: 700; transition: background .3s; }
+.rsvp i { font-style: normal; display: inline !important; transition: transform .4s var(--ease); }
+.rsvp:hover { background: var(--ink); }
+.rsvp:hover i { transform: translate(2px, -2px); }
+.lineup a.ig { color: var(--ink); background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .4s var(--ease), color .3s; }
+.lineup a.ig:hover { color: var(--wine); background-size: 100% 1px; }
+.lineup .guest { color: var(--muted); font-size: .9em; }
+.facts, .lineup { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 28px; }
+@media (min-width: 901px) {
+  .now__flyer { position: sticky; top: clamp(24px, 5vh, 56px); height: auto; min-height: 0; margin-top: calc(13px * 1.65 + 18px); }
+}

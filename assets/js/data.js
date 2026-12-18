@@ -212,14 +212,23 @@ window.SITE = {
   },
 
   now: {
-    title: "What Tempo?",
     episode: "ep.01 — soft affair",
     date: "2026-12-15T18:00:00+01:00",
-    time: "18:00 – 00:00",
+    time: "18:00–00:00",
     venue: "Secret Location",
-    exhibition: ["Angel Schneider-Reuter", "Elly Pugh", "Elizaveta Bogachova", "Deniz Cınbıl", "Petra Huberova", "Selin Tahtakılıç"],
-    djs: ["NicoFiftyfour", "Ima b2b Ossios"],
-    link: "https://luma.com/qx7m9acf"
+
+    exhibition: [
+      ["Angel Schneider-Reuter", "angel.schneiderreuter"], ["Elly Pugh", "elly.pgh"], ["Elizaveta Bogachova", "lisa.bogachova"],
+      ["Deniz Cınbıl", "denizzzc"], ["Petra Huberova", "huberovapetra"], ["Selin Tahtakılıç", "selin.tahtakilic"]
+    ],
+
+    djs: [
+      [["NicoFiftyfour", "nicofiftyfour"]],
+      [["Ima", "imasudeniz"], ["Ossios", "ossiossios"]],
+      [["Baroć", "baroc___"]]
+    ],
+    link: "https://luma.com/qx7m9acf",
+    telegram: "https://t.me/+2nn-t_sIdj43NDU0"
   },
 
   services: {
@@ -391,9 +400,9 @@ window.SITE = {
       "kof.sub": "Founder / Creative Director · Istanbul",
       "kof.intro": "Istanbul’s first independent electronic music platform, built with my team in 2022. For four years we archived the city’s electronic music, backed its artists and gave the scene a safe place to meet.",
       "kof.hl": "Selected", "kof.watch": "Watch", "kof.with": "Worked with", "kof.yt": "YouTube archive", "kof.ig": "Instagram",
-      "now.lbl": "Now — Berlin", "now.role": "Creator & Producer", "now.curator": "Curator",
-      "now.text": "A new series I’m producing in Berlin: a mini exhibition and a listening session in one evening. Nine artists in the first episode.",
-      "now.exhibition": "Exhibition", "now.djs": "DJs", "now.date": "Date", "now.rsvp": "RSVP on Luma", "now.venue": "Venue",
+      "now.lblPast": "Series · Berlin", "now.roleL": "Role", "now.guest": "surprise guest", "now.tg": "Join the Telegram group", "now.lbl": "Now — Berlin", "now.role": "Creator & Producer", "now.curator": "Curator",
+      "now.text": "A series I created and produce in Berlin: a mini exhibition and a listening session in one evening. The first episode took place on 15 December, with nine artists and 70⁠–⁠80 guests.",
+      "now.exhibition": "Exhibition", "now.djs": "Selectors", "now.date": "Date", "now.rsvp": "RSVP on Luma", "now.venue": "Venue",
       "now.in": "In {n} days", "now.tomorrow": "Tomorrow", "now.today": "Tonight", "now.past": "Past episode",
       "info.lbl": "Info",
       "info.1": "Creative producer & project manager with a background in Industrial Engineering, working for the creative scene.",
@@ -414,10 +423,10 @@ window.SITE = {
       "kof.sub": "Gründer / Creative Director · Istanbul",
       "kof.intro": "Istanbuls erste unabhängige Plattform für elektronische Musik, 2022 mit meinem Team gegründet. Vier Jahre lang haben wir die elektronische Musik der Stadt archiviert, ihre Artists unterstützt und der Szene einen Ort gegeben, an dem sie sicher zusammenkommen konnte.",
       "kof.hl": "Auswahl", "kof.watch": "Ansehen", "kof.with": "Zusammenarbeit mit", "kof.yt": "YouTube-Archiv", "kof.ig": "Instagram",
-      "now.lbl": "Jetzt — Berlin", "now.role": "Creator & Producer", "now.curator": "Kuration",
-      "now.text": "Eine neue Reihe, die ich in Berlin produziere: eine Mini-Ausstellung und eine Listening Session an einem Abend. Neun Artists in der ersten Folge.",
-      "now.exhibition": "Ausstellung", "now.djs": "DJs", "now.date": "Datum", "now.rsvp": "Anmelden auf Luma", "now.venue": "Ort",
-      "now.in": "In {n} Tagen", "now.tomorrow": "Morgen", "now.today": "Heute Abend", "now.past": "Vergangene Folge",
+      "now.lblPast": "Reihe · Berlin", "now.roleL": "Rolle", "now.guest": "Überraschungsgast", "now.tg": "Zur Telegram-Gruppe", "now.lbl": "Jetzt — Berlin", "now.role": "Creator & Producer", "now.curator": "Kuration",
+      "now.text": "Eine Reihe, die ich in Berlin ins Leben gerufen habe und produziere: eine Mini-Ausstellung und eine Listening Session an einem Abend. Die erste Ausgabe fand am 15. Dezember statt, mit neun Artists und 70⁠–⁠80 Gästen.",
+      "now.exhibition": "Ausstellung", "now.djs": "Selectors", "now.date": "Datum", "now.rsvp": "Auf Luma anmelden", "now.venue": "Ort",
+      "now.in": "In {n} Tagen", "now.tomorrow": "Morgen", "now.today": "Heute Abend", "now.past": "Vergangene Ausgabe",
       "info.lbl": "Info",
       "info.1": "Creative Producer & Projektmanager mit Hintergrund im Wirtschaftsingenieurwesen, für Musik- und Kulturprojekte.",
       "info.2": "Ich komme aus der Szene: Als Baroć lege ich seit 2019 auf und produziere Musik. Mit KOF Project habe ich 300+ Artists kuratiert und betreut und Brand-Kollaborationen mit Pernod Ricard, Soho House Istanbul und Grand Hyatt umgesetzt. In der Produktion habe ich an Kurzfilmen, Kampagnen und Musikvideos gearbeitet, darunter ein preisgekrönter Kurzfilm.",
