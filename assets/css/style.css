@@ -691,3 +691,17 @@ body { font-size: 15.5px; line-height: 1.6; letter-spacing: 0; }
 @media (min-width: 901px) {
   .now__flyer { position: sticky; top: clamp(24px, 5vh, 56px); height: auto; min-height: 0; margin-top: calc(13px * 1.65 + 18px); }
 }
+
+
+::selection { background: var(--wine); color: var(--bg); }
+.xfader__knob::after { background: var(--bg); }
+.nv.is-active span, .side__works a.is-active, .filters button[aria-pressed="true"], .side__works a:hover { background: none !important; color: var(--wine); }
+.side__works a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.tag, .wk__view, .pv__pending { background: var(--wine); color: var(--bg); }
+.tag.is-past { background: var(--line); color: var(--muted); }
+.btn:hover { background: var(--wine); color: var(--bg); }
+.sheet__top { border-bottom: 1px solid var(--wine); }
+.vinyl__go { background: none; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.reel-btn:hover .reel-btn__dot { background: var(--wine); color: var(--bg); }
+.reel__close { color: var(--bg); }
+a.sheet__tab:hover { background: var(--sheet); text-decoration: underline; text-underline-offset: 3px; }
