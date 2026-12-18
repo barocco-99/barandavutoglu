@@ -223,8 +223,8 @@ window.SITE = {
   },
 
   services: {
-    en: ["Creative Strategy & Concept Development", "Project & Production Management", "Video & Content Production", "Event & Experience Production", "Location Scouting & Curation", "Artist Booking & Talent Relations", "Brand Partnerships & Sponsorship Management"],
-    de: ["Kreativstrategie & Konzeptentwicklung", "Projekt- & Produktionsmanagement", "Video- & Content-Produktion", "Event- & Experience-Produktion", "Location-Scouting & Kuration", "Artist-Booking & Talent Relations", "Brand-Partnerschaften & Sponsoring-Management"]
+    en: ["Concepts", "Production management", "Video & content", "Events", "Locations", "Artist booking", "Sponsorships"],
+    de: ["Konzepte", "Produktionsleitung", "Video & Content", "Events", "Locations", "Artist-Booking", "Sponsoring"]
   },
 
   cv: {
@@ -292,8 +292,8 @@ window.SITE = {
         projects: ["Nike — Hope Alkazar × Esra Gülmen", "Blok Maçka", "Crossfingers × Piknik Works", "Calling Mag", "Chillout Festival"] }
     ],
     awards: {
-      en: ["Best Creative Networking CEO 2023, Turkey — Middle East CEO of the Year Awards, MEA Markets", "“İlk Deneyler” award — 6th Istanbul Intl. Experimental Film Festival (Ben-gi)", "Panorama selection — Intl. İzmir Short Film Festival (Ben-gi)"],
-      de: ["Best Creative Networking CEO 2023, Türkei — Middle East CEO of the Year Awards, MEA Markets", "„İlk Deneyler“-Preis — 6. Istanbul Intl. Experimental Film Festival (Ben-gi)", "Panorama-Auswahl — Intl. İzmir Short Film Festival (Ben-gi)"]
+      en: ["“İlk Deneyler” award — 6th Istanbul Intl. Experimental Film Festival (Ben-gi)", "Panorama selection — Intl. İzmir Short Film Festival (Ben-gi)"],
+      de: ["„İlk Deneyler“-Preis — 6. Istanbul Intl. Experimental Film Festival (Ben-gi)", "Panorama-Auswahl — Intl. İzmir Short Film Festival (Ben-gi)"]
     },
     music: { title: "Baroć", years: "2019 —", role: { en: "DJ & Music Producer", de: "DJ & Music Producer" }, place: "Istanbul / Berlin" },
     tools: ["Adobe Photoshop", "Adobe Premiere Pro", "Ableton Live", "Canva", "Edits", "Microsoft Excel"],
@@ -383,7 +383,7 @@ window.SITE = {
   i18n: {
     en: {
       "nav.info": "Info", "nav.work": "Work", "nav.kof": "KOF Project", "nav.now": "Now", "nav.cv": "CV", "nav.contact": "Contact", "nav.menu": "Menu", "nav.close": "Close",
-      "intro.1": "Hey, it’s Baran, a Berlin-based",
+      "intro.1": "Hola, it’s Baran, a Berlin-based",
       "intro.2": "Creative Producer", "intro.3": "Project Manager", "intro.4": "Selected productions further down.", "intro.5": "Always ready for what’s not on the call sheet.", "pass.band": "Crew · All areas",
       "vinyl.hint": "tap for a track", "vinyl.lbl": "Baroć recommends", "vinyl.listen": "Listen", "vinyl.next": "another one", "vinyl.aria": "Record: get a song recommendation",
       "work.all": "All", "work.title": "Works", "work.reel": "Showreel", "work.view": "View project", "work.watch": "Watch on current site",
@@ -406,7 +406,7 @@ window.SITE = {
     },
     de: {
       "nav.info": "Info", "nav.work": "Arbeiten", "nav.kof": "KOF Project", "nav.now": "Jetzt", "nav.cv": "CV", "nav.contact": "Kontakt", "nav.menu": "Menü", "nav.close": "Schließen",
-      "intro.1": "Hey, ich bin Baran. In Berlin arbeite ich als",
+      "intro.1": "Hola, ich bin Baran. In Berlin arbeite ich als",
       "intro.2": "Creative Producer", "intro.3": "Projektmanager", "intro.4": "Ausgewählte Produktionen weiter unten.", "intro.5": "Immer bereit für das, was nicht im Drehplan steht.", "pass.band": "Crew · Alle Bereiche",
       "vinyl.hint": "Antippen für einen Track", "vinyl.lbl": "Baroć empfiehlt", "vinyl.listen": "Anhören", "vinyl.next": "noch einer", "vinyl.aria": "Platte: Song-Empfehlung",
       "work.all": "Alle", "work.title": "Arbeiten", "work.reel": "Showreel", "work.view": "Projekt ansehen", "work.watch": "Auf der aktuellen Seite ansehen",
