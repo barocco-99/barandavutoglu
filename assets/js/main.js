@@ -413,6 +413,14 @@
     });
   }
 
+  function initWtClip() {
+    const v = $(".js-wt-clip"); if (!v) return;
+    let held = false;
+    v.addEventListener("click", () => { held = !v.paused; held ? v.pause() : v.play().catch(() => {}); });
+    if (reduce) return;
+    new IntersectionObserver(([e]) => { if (e.isIntersecting && !held) v.play().catch(() => {}); else if (!e.isIntersecting) v.pause(); }, { threshold: 0.25 }).observe(v);
+  }
+
   function initReel() {
     const box = $("#reel"), vid = $(".reel__video", box), open = $(".js-reel");
     if (!box || !open) return;
@@ -658,6 +666,7 @@
   initVinyl();
   initFader();
   initReel();
+  initWtClip();
   const start = () => playIntro(nChars);
   (document.fonts ? Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 1200))]) : Promise.resolve()).then(() => requestAnimationFrame(start));
 
