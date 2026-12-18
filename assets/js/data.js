@@ -1,16 +1,4 @@
-/* ==========================================================================
-   SITE CONTENT — Baran Davutoğlu, Creative Producer
-   Everything on the site lives here. Edit text, add work, swap links.
-   Anything containing "TBC" shows with a dotted underline until replaced.
 
-   ADD A VIDEO
-   1. bash tools/make-previews.sh <id> <path/to/file.mov> [start-second]
-      → media/<id>/poster.jpg, preview.mp4, full.mp4
-   2. Fill `video` for that project:
-      video: { poster: "media/<id>/poster.jpg", preview: "media/<id>/preview.mp4", src: "media/<id>/full.mp4" }
-      or with Vimeo:  video: { poster: "...", preview: "...", vimeo: "123456789" }
-   Until then `link` points to the video on the current barandavutoglu.de site.
-   ========================================================================== */
 
 window.SITE = {
   person: {
@@ -29,7 +17,6 @@ window.SITE = {
     motion:     { en: "Motion",     de: "Motion" }
   },
 
-  /* ---- WORK ---- first three lead the list */
   work: [
     {
       id: "bengi", title: "Ben-gi", series: "cinematic",
@@ -41,7 +28,6 @@ window.SITE = {
       },
       facts: [["Producer", "FOK Productions"], ["Director", "Selen Terzi Öztekin"], ["Location", "Hatay / Antakya"], ["Budget", "€30K+"], ["Award", "İlk Deneyler — 6th Istanbul Intl. Experimental Film Festival"], ["Selection", "Panorama — Intl. İzmir Short Film Festival"]],
       tone: ["#efe6e2", "#c4848a", "#e6d0b4"],
-      link: "https://www.barandavutoglu.de/works-1-3/v/30-minute-bedtime-unwind-zgfew-9aj2a-2x4mx",
       video: { poster: "media/bengi/poster.jpg", preview: "media/bengi/preview.mp4", src: "media/bengi/full.mp4" }
     },
     {
@@ -54,7 +40,6 @@ window.SITE = {
       },
       facts: [["Producer", "FOK Productions"], ["Client", "LC Waikiki"], ["Region", "Hatay"], ["Programme", "€70K+"]],
       tone: ["#ede7e3", "#b07d86", "#e9dcc6"],
-      link: "https://www.barandavutoglu.de/works-1-3/v/5-tips-for-beginners-ygxdc-65axm-pnthf",
       video: { poster: "media/lifeline/poster.jpg", preview: "media/lifeline/preview.mp4", src: "media/lifeline/full.mp4" }
     },
     {
@@ -67,7 +52,6 @@ window.SITE = {
       },
       facts: [["Producer", "FOK Productions"], ["Artist", "Ozan Tekin"], ["Views", "10K+"]],
       tone: ["#ece4e1", "#7d3a45", "#e7cdb7"],
-      link: "https://www.barandavutoglu.de/works-1-3/v/ozan-tekin-music-video",
       video: { poster: "media/ozan-tekin/poster.jpg", preview: "media/ozan-tekin/preview.mp4", src: "media/ozan-tekin/full.mp4" }
     },
     {
@@ -76,7 +60,7 @@ window.SITE = {
       role: "Executive Producer",
       text: {
         en: "Music video for Cavlas, a rock band from Istanbul. Executive producer, from concept to delivery on a €5K budget.",
-        de: "Musikvideo für Cavlas, eine Rockband aus Istanbul. Executive Producer, vom Konzept bis zur Abgabe, mit einem Budget von €5K."
+        de: "Musikvideo für Cavlas, eine Rockband aus Istanbul. Executive Producer, vom Konzept bis zur Abgabe, mit einem Budget von 5.000 €."
       },
       facts: [["Artist", "Cavlas — rock band, Istanbul"], ["Budget", "€5K"]],
       tone: ["#ebe4e2", "#8a3a44", "#d9cfc6"],
@@ -92,7 +76,6 @@ window.SITE = {
       },
       facts: [["Producer", "FOK Productions"], ["Agency", "Planner.Co"], ["Client", "Mubi · Tuborg"]],
       tone: ["#ece5e7", "#9e5d6b", "#ecd5c8"],
-      link: "https://www.barandavutoglu.de/works-1-3/v/tips-for-better-focus-pmwhb-bpkt6-dczlp",
       video: { poster: "media/mubi-tuborg/poster.jpg", preview: "media/mubi-tuborg/preview.mp4", src: "media/mubi-tuborg/full.mp4" }
     },
     {
@@ -105,7 +88,6 @@ window.SITE = {
       },
       facts: [["Producer", "FOK Productions"], ["Agency", "Planner.Co"], ["Client", "Nivogo"], ["Scope", "Locations · Cast · Pre/Post · On-set"]],
       tone: ["#f0e8e3", "#d49c8f", "#dcc7cb"],
-      link: "https://www.barandavutoglu.de/works-1-3/v/practicing-mindfulness-w8lwn-rbz8f-nxlsj",
       video: { poster: "media/nivogo/poster.jpg", preview: "media/nivogo/preview.mp4", src: "media/nivogo/full.mp4" }
     },
     {
@@ -118,7 +100,6 @@ window.SITE = {
       },
       facts: [["Producer", "FOK Productions"], ["Agency", "Planner.Co"], ["Client", "Philips"], ["Event", "Istanbul Coffee Festival"]],
       tone: ["#efe7e1", "#c99a7e", "#e2d1d3"],
-      link: "https://www.barandavutoglu.de/works-1-3/v/philips-istanbul-coffee-festival",
       video: { poster: "media/philips/poster.jpg", preview: "media/philips/preview.mp4", src: "media/philips/full.mp4" }
     },
     {
@@ -131,7 +112,6 @@ window.SITE = {
       },
       facts: [["Producer", "FOK Productions"], ["Agency", "Planner.Co"], ["Client", "Adidas · Beşiktaş"]],
       tone: ["#ebe7e5", "#8e5a63", "#ddd2c4"],
-      link: "https://www.barandavutoglu.de/works-1-3/v/adidas-x-beikta",
       video: { poster: "media/adidas-besiktas/poster.jpg", preview: "media/adidas-besiktas/preview.mp4", src: "media/adidas-besiktas/full.mp4", vertical: true }
     },
     {
@@ -144,7 +124,6 @@ window.SITE = {
       },
       facts: [["Producer", "FOK Productions"], ["Agency", "Planner.Co"], ["Client", "Barbie · Toyzz Shop"]],
       tone: ["#f1e6e6", "#e0a3aa", "#e8d8c3"],
-      link: "https://www.barandavutoglu.de/works-1-3/v/barbie-x-toyzz-shop",
       video: { poster: "media/barbie-toyzz/poster.jpg", preview: "media/barbie-toyzz/preview.mp4", src: "media/barbie-toyzz/full.mp4", vertical: true }
     },
     {
@@ -157,7 +136,6 @@ window.SITE = {
       },
       facts: [["Producer", "FOK Productions"], ["Agency", "Planner.Co"], ["Client", "Decathlon"]],
       tone: ["#ede8e4", "#b8766f", "#d9cfd3"],
-      link: "https://www.barandavutoglu.de/works-1-3/v/decathlon",
       video: { poster: "media/decathlon/poster.jpg", preview: "media/decathlon/preview.mp4", src: "media/decathlon/full.mp4" }
     },
     {
@@ -166,11 +144,10 @@ window.SITE = {
       role: "Producer / Director",
       text: {
         en: "A one-minute short about the effects of the earthquake. Written, produced and directed; submitted to festivals.",
-        de: "Ein einminütiger Kurzfilm über die Folgen des Erdbebens. Produziert und inszeniert; bei Festivals eingereicht."
+        de: "Ein einminütiger Kurzfilm über die Folgen des Erdbebens. Geschrieben, produziert und inszeniert; bei Festivals eingereicht."
       },
       facts: [["Status", "Festival submission"]],
       tone: ["#e9e5e5", "#8f6b72", "#dfd0c9"],
-      link: "https://www.barandavutoglu.de/works-1-3/v/broken-reflections",
       video: { poster: "media/broken-reflections/poster.jpg", preview: "media/broken-reflections/preview.mp4", src: "media/broken-reflections/full.mp4" }
     },
     {
@@ -183,12 +160,10 @@ window.SITE = {
       },
       facts: [["Producer", "FOK Productions"], ["Agency", "Planner.Co"], ["Client", "Decathlon"]],
       tone: ["#eee7e3", "#c48a7a", "#d8cdd6"],
-      link: "https://www.barandavutoglu.de/works-1-3/v/decathlonnn",
       video: { poster: "media/decathlon-motion/poster.jpg", preview: "media/decathlon-motion/preview.mp4", src: "media/decathlon-motion/full.mp4" }
     }
   ],
 
-  /* ---- KOF PROJECT ---- */
   kof: {
     years: "2022 — 2026",
     youtube: "https://www.youtube.com/@kof.project",
@@ -213,7 +188,7 @@ window.SITE = {
     highlights: [
       { what: "Mahalle Mix", who: "Olmeca — Pernod Ricard",
         en: "Three-part neighbourhood mix series, produced end to end. Valued at €50K+.",
-        de: "Dreiteilige Neighbourhood-Mix-Serie, komplett produziert. Wert: €50K+." },
+        de: "Dreiteilige Neighbourhood-Mix-Serie, komplett produziert. Wert: über 50.000 €." },
       { what: { en: "Main sponsor 2025", de: "Hauptsponsor 2025" }, who: "Olmeca — via The Others Agency",
         en: "A recurring monthly partnership. 20+ DJ sets booked for Olmeca-sponsored events.",
         de: "Monatliche Partnerschaft. 20+ DJ-Sets für Olmeca-Events gebucht." },
@@ -236,7 +211,6 @@ window.SITE = {
     brands: ["Pernod Ricard", "Olmeca", "The Others Agency", "Planner.Co", "Nebula Agency", "Soho House Istanbul", "Grand Hyatt", "Istanbul Coffee Festival", "Analog Kültür", "Kahve Dünyası", "Zemin Berlin"]
   },
 
-  /* ---- NOW: What Tempo? ---- */
   now: {
     title: "What Tempo?",
     episode: "ep.01 — soft affair",
@@ -248,20 +222,17 @@ window.SITE = {
     link: "https://luma.com/qx7m9acf"
   },
 
-  /* ---- SERVICES ---- */
   services: {
     en: ["Creative Strategy & Concept Development", "Project & Production Management", "Video & Content Production", "Event & Experience Production", "Location Scouting & Curation", "Artist Booking & Talent Relations", "Brand Partnerships & Sponsorship Management"],
     de: ["Kreativstrategie & Konzeptentwicklung", "Projekt- & Produktionsmanagement", "Video- & Content-Produktion", "Event- & Experience-Produktion", "Location-Scouting & Kuration", "Artist-Booking & Talent Relations", "Brand-Partnerschaften & Sponsoring-Management"]
   },
 
-  /* ---- CV ---- */
   cv: {
-    /* Each entry: years, title, role, place, a one-line summary (en/de),
-       optional `points` (duties, en/de lists) and `projects` (selected work). */
+
     experience: [
       { years: "2026 —", title: "What Tempo?", role: { en: "Creator & Producer", de: "Creator & Producer" }, place: "Berlin",
-        en: "Conceived and produce a Berlin series pairing a mini exhibition with a listening session. Ep.01: nine artists, curated by Lory Stefl; I own concept, partners, budget and production.",
-        de: "Konzipiert und produziert: eine Berliner Reihe aus Mini-Ausstellung und Listening-Session. Ep.01: neun Artists, kuratiert von Lory Stefl; Konzept, Partner, Budget und Produktion liegen bei mir." },
+        en: "Conceived and produce a Berlin series pairing a mini exhibition with a listening session. Ep.01: nine artists, curated by Lory Stefl. Responsible for concept, partners, budget and production.",
+        de: "Konzipiert und produziert: eine Berliner Reihe aus Mini-Ausstellung und Listening-Session. Ep.01: neun Artists, kuratiert von Lory Stefl. Verantwortlich für Konzept, Partner, Budget und Produktion." },
       { years: "2022 — 2026", title: "KOF Project", role: { en: "Founder / Creative Director", de: "Gründer / Creative Director" }, place: "Istanbul",
         en: "Founded and led Istanbul’s first independent electronic music platform for four years: strategy, team, partnerships and P&L.",
         de: "Istanbuls erste unabhängige Plattform für elektronische Musik gegründet und vier Jahre geleitet: Strategie, Team, Partnerschaften und Budgetverantwortung." ,
@@ -270,7 +241,7 @@ window.SITE = {
             "Secured Olmeca (Pernod Ricard) as 2025 main sponsor via The Others Agency and ran the partnership monthly: 20+ DJ sets booked and delivered for sponsored events",
             "Executive-produced the three-part Mahalle Mix series for Olmeca, €50K+: concept, crew, locations, artists and delivery under one budget",
             "Built and led the team across booking, video, concept and events; set priorities, hired freelancers and signed off every release",
-            "Curated and managed 300+ artists; built a 266-set YouTube archive that became the reference for the city’s electronic scene",
+            "Curated and managed 300+ artists; built a 266-set YouTube archive of the city’s electronic scene",
             "Delivered bookings, video and commercial events for Olmeca, Ballantine’s and Efes; DJ curation for Soho House Istanbul and Grand Hyatt",
             "Launched formats with partners: KOF stage at Istanbul Coffee Festival, in-store sessions at Analog Kültür, Sıra Nights, and the first KOF night in Berlin",
             "Full commercial ownership: pitches, budgets, artist fees, contracts and timelines"
@@ -279,7 +250,7 @@ window.SITE = {
             "Olmeca (Pernod Ricard) über The Others Agency als Hauptsponsor 2025 gewonnen und die Partnerschaft monatlich geführt: 20+ DJ-Sets für Sponsoren-Events gebucht und umgesetzt",
             "Die dreiteilige Mahalle-Mix-Serie für Olmeca als Executive Producer verantwortet, €50K+: Konzept, Crew, Locations, Artists und Abgabe in einem Budget",
             "Team für Booking, Video, Konzept und Events aufgebaut und geleitet; Prioritäten gesetzt, Freelancer engagiert, jede Veröffentlichung freigegeben",
-            "300+ Artists kuratiert und betreut; ein Archiv aus 266 Sets auf YouTube aufgebaut, die Referenz für die elektronische Szene der Stadt",
+            "300+ Artists kuratiert und betreut; ein Archiv der elektronischen Szene der Stadt mit 266 Sets auf YouTube aufgebaut",
             "Bookings, Video und Commercial Events für Olmeca, Ballantine’s und Efes umgesetzt; DJ-Kuration für Soho House Istanbul und Grand Hyatt",
             "Formate mit Partnern gestartet: KOF-Bühne beim Istanbul Coffee Festival, In-Store-Sessions bei Analog Kültür, Sıra Nights und die erste KOF-Nacht in Berlin",
             "Volle kaufmännische Verantwortung: Pitches, Budgets, Artist-Gagen, Verträge und Zeitpläne"
@@ -299,7 +270,7 @@ window.SITE = {
             "Budgets bis €70K+ (Lifeline, Dokumentarprogramm für LC Waikiki) und €30K+ (Ben-gi, preisgekrönter Kurzfilm) verantwortet",
             "Angebote, Treatments und Kalkulationen für Agentur-Pitches erstellt, meist mit Planner.Co, für Adidas, Philips, Decathlon und Mubi × Tuborg",
             "Für jede Produktion eine Freelance-Crew zusammengestellt und geführt; verantwortlich für Zeitplan, Logistik und Entscheidungen am Set",
-            "Zentraler Ansprechpartner für Agenturen und Kund*innen vom ersten Call bis zum finalen Schnitt; Executive Producer beim Musikvideo von Cavlas"
+            "Zentraler Ansprechpartner für Agenturen und Kunden vom ersten Call bis zum finalen Schnitt; Executive Producer beim Musikvideo von Cavlas"
           ]
         },
         projects: ["Ben-gi", "Lifeline", "Ozan Tekin — “Life Blooms In Concrete”", "Mubi × Tuborg", "Nivogo", "Philips", "Adidas × Beşiktaş", "Barbie × Toyzz Shop", "Decathlon", "Doğruluk Payı — “How to Calculate Unemployment?”", "Denebunu Awards"] },
@@ -309,13 +280,13 @@ window.SITE = {
         points: {
           en: [
             "Ran brand activations and campaigns for clients including Nike, from plan and budget to on-site delivery",
-            "Directed art direction and design suppliers to brief, brand guidelines and deadline",
+            "Briefed and managed art directors and designers to brand guidelines and deadline",
             "Led post-event reviews with clients and turned the results into the next brief"
           ],
           de: [
             "Brand-Aktivierungen und Kampagnen für Kunden wie Nike umgesetzt, von Plan und Budget bis zur Umsetzung vor Ort",
             "Art Direction und Design-Dienstleister nach Briefing, Markenrichtlinien und Deadline gesteuert",
-            "Nachbereitung mit Kund*innen geleitet und die Ergebnisse in das nächste Briefing überführt"
+            "Nachbereitung mit Kunden geleitet und die Ergebnisse in das nächste Briefing überführt"
           ]
         },
         projects: ["Nike — Hope Alkazar × Esra Gülmen", "Blok Maçka", "Crossfingers × Piknik Works", "Calling Mag", "Chillout Festival"] }
@@ -325,15 +296,13 @@ window.SITE = {
       de: ["Best Creative Networking CEO 2023, Türkei — Middle East CEO of the Year Awards, MEA Markets", "„İlk Deneyler“-Preis — 6. Istanbul Intl. Experimental Film Festival (Ben-gi)", "Panorama-Auswahl — Intl. İzmir Short Film Festival (Ben-gi)"]
     },
     music: { title: "Baroć", years: "2019 —", role: { en: "DJ & Music Producer", de: "DJ & Music Producer" }, place: "Istanbul / Berlin" },
-    tools: ["Adobe Photoshop", "Adobe Premiere Pro", "Ableton Live", "Canva", "Edits", "Microsoft Excel", "Claude Code — AI agents & automation"],
+    tools: ["Adobe Photoshop", "Adobe Premiere Pro", "Ableton Live", "Canva", "Edits", "Microsoft Excel"],
     languages: {
       en: ["Turkish — native", "English — C1", "German — A2", "Arabic — A2"],
       de: ["Türkisch — Muttersprache", "Englisch — C1", "Deutsch — A2", "Arabisch — A2"]
     }
   },
 
-  /* ---- VINYL: the little record on the intro. Tap = one of these, shuffled. From Baroć's Jazzoć 2 + Jazzoć 3 crates.
-     url = a direct YouTube link; otherwise it opens a YouTube search for q (or artist + title). ---- */
   vinyl: {
     tracks: [
       { a: "Ahmed Malek", t: "Maya" },
@@ -411,17 +380,16 @@ window.SITE = {
     ]
   },
 
-  /* ---- INTERFACE TEXT ---- */
   i18n: {
     en: {
       "nav.info": "Info", "nav.work": "Work", "nav.kof": "KOF Project", "nav.now": "Now", "nav.cv": "CV", "nav.contact": "Contact", "nav.menu": "Menu", "nav.close": "Close",
       "intro.1": "Hey, it’s Baran, a Berlin-based",
-      "intro.2": "Creative Producer", "intro.3": "Project Manager", "intro.4": "Below is a selection of productions I was part of.", "intro.5": "Always ready for what’s not on the call sheet.", "pass.band": "Crew · All areas",
+      "intro.2": "Creative Producer", "intro.3": "Project Manager", "intro.4": "Selected productions further down.", "intro.5": "Always ready for what’s not on the call sheet.", "pass.band": "Crew · All areas",
       "vinyl.hint": "tap for a track", "vinyl.lbl": "Baroć recommends", "vinyl.listen": "Listen", "vinyl.next": "another one", "vinyl.aria": "Record: get a song recommendation",
       "work.all": "All", "work.title": "Works", "work.reel": "Showreel", "work.view": "View project", "work.watch": "Watch on current site",
       "p.close": "Close", "p.back": "Back", "p.prev": "Prev", "p.next": "Next", "p.pending": "Video coming soon", "p.role": "Role", "p.type": "Format",
       "kof.sub": "Founder / Creative Director · Istanbul",
-      "kof.intro": "Istanbul’s first independent electronic music platform. I built it with my team in 2022, and for four years we archived the city’s electronic music, backed its artists and held a safe space for the scene, through artist booking, video and concept production, and events.",
+      "kof.intro": "Istanbul’s first independent electronic music platform, built with my team in 2022. For four years we archived the city’s electronic music, backed its artists and gave the scene a safe place to meet.",
       "kof.hl": "Selected", "kof.watch": "Watch", "kof.with": "Worked with", "kof.yt": "YouTube archive", "kof.ig": "Instagram",
       "now.lbl": "Now — Berlin", "now.role": "Creator & Producer", "now.curator": "Curator",
       "now.text": "A new series I’m producing in Berlin: a mini exhibition and a listening session in one evening. Nine artists in the first episode.",
@@ -429,8 +397,8 @@ window.SITE = {
       "now.in": "In {n} days", "now.tomorrow": "Tomorrow", "now.today": "Tonight", "now.past": "Past episode",
       "info.lbl": "Info",
       "info.1": "Creative producer & project manager with a background in Industrial Engineering, working for the creative scene.",
-      "info.2": "I come from inside the scene: as Baroć, I’ve been DJing and producing music since 2019, so I live the culture I produce for. With KOF Project I curated and managed 300+ artists and ran brand collaborations with Pernod Ricard, Soho House Istanbul and Grand Hyatt. I’ve worked in production on short films, brand campaigns and music videos, including an award-winning short film.",
-      "info.3": "Working with me means production from someone fully inside the culture, with the structure of a producer who delivers. Now based in Berlin, bringing the same approach to new cities, partners and cultural contexts.",
+      "info.2": "I come from inside the scene: as Baroć, I’ve been DJing and producing music since 2019. With KOF Project I curated and managed 300+ artists and ran brand collaborations with Pernod Ricard, Soho House Istanbul and Grand Hyatt. I’ve worked in production on short films, brand campaigns and music videos, including an award-winning short film.",
+      "info.3": "Now in Berlin, I produce events, films and campaigns for brands, venues and artists who want them done properly.",
       "info.services": "Services",
       "cv.lbl": "CV", "cv.download": "Download CV (PDF)", "cv.exp": "Experience", "cv.skills": "Services", "cv.awards": "Awards & selections", "cv.clients": "Brands & partners", "cv.lang": "Languages", "cv.tools": "Tools", "cv.music": "Music", "cv.contact": "Contact",
       "contact.lbl": "For projects and requests", "contact.copy": "Copy address", "contact.copied": "Copied", "contact.time": "Berlin",
@@ -438,22 +406,22 @@ window.SITE = {
     },
     de: {
       "nav.info": "Info", "nav.work": "Arbeiten", "nav.kof": "KOF Project", "nav.now": "Jetzt", "nav.cv": "CV", "nav.contact": "Kontakt", "nav.menu": "Menü", "nav.close": "Schließen",
-      "intro.1": "Hey, ich bin Baran, in Berlin als",
-      "intro.2": "Creative Producer", "intro.3": "Projektmanager", "intro.4": "Unten eine Auswahl an Produktionen, an denen ich beteiligt war.", "intro.5": "Immer bereit für das, was nicht im Drehplan steht.", "pass.band": "Crew · Alle Bereiche",
-      "vinyl.hint": "tipp für einen Track", "vinyl.lbl": "Baroć empfiehlt", "vinyl.listen": "Anhören", "vinyl.next": "noch einer", "vinyl.aria": "Platte: Song-Empfehlung",
+      "intro.1": "Hey, ich bin Baran. In Berlin arbeite ich als",
+      "intro.2": "Creative Producer", "intro.3": "Projektmanager", "intro.4": "Ausgewählte Produktionen weiter unten.", "intro.5": "Immer bereit für das, was nicht im Drehplan steht.", "pass.band": "Crew · Alle Bereiche",
+      "vinyl.hint": "Antippen für einen Track", "vinyl.lbl": "Baroć empfiehlt", "vinyl.listen": "Anhören", "vinyl.next": "noch einer", "vinyl.aria": "Platte: Song-Empfehlung",
       "work.all": "Alle", "work.title": "Arbeiten", "work.reel": "Showreel", "work.view": "Projekt ansehen", "work.watch": "Auf der aktuellen Seite ansehen",
-      "p.close": "Schließen", "p.back": "Zurück", "p.prev": "Vorheriges", "p.next": "Weiter", "p.pending": "Video folgt", "p.role": "Rolle", "p.type": "Format",
+      "p.close": "Schließen", "p.back": "Zurück", "p.prev": "Vorher", "p.next": "Weiter", "p.pending": "Video folgt", "p.role": "Rolle", "p.type": "Format",
       "kof.sub": "Gründer / Creative Director · Istanbul",
-      "kof.intro": "Istanbuls erste unabhängige Plattform für elektronische Musik. 2022 mit meinem Team gegründet. Vier Jahre lang haben wir die elektronische Musik der Stadt archiviert, ihre Artists unterstützt und der Szene einen sicheren Raum gegeben, mit Artist-Booking, Video- und Konzeptproduktion und Events.",
+      "kof.intro": "Istanbuls erste unabhängige Plattform für elektronische Musik, 2022 mit meinem Team gegründet. Vier Jahre lang haben wir die elektronische Musik der Stadt archiviert, ihre Artists unterstützt und der Szene einen Ort gegeben, an dem sie sicher zusammenkommen konnte.",
       "kof.hl": "Auswahl", "kof.watch": "Ansehen", "kof.with": "Zusammenarbeit mit", "kof.yt": "YouTube-Archiv", "kof.ig": "Instagram",
       "now.lbl": "Jetzt — Berlin", "now.role": "Creator & Producer", "now.curator": "Kuration",
       "now.text": "Eine neue Reihe, die ich in Berlin produziere: eine Mini-Ausstellung und eine Listening Session an einem Abend. Neun Artists in der ersten Folge.",
       "now.exhibition": "Ausstellung", "now.djs": "DJs", "now.date": "Datum", "now.rsvp": "Anmelden auf Luma", "now.venue": "Ort",
       "now.in": "In {n} Tagen", "now.tomorrow": "Morgen", "now.today": "Heute Abend", "now.past": "Vergangene Folge",
       "info.lbl": "Info",
-      "info.1": "Creative Producer & Projektmanager mit Hintergrund im Wirtschaftsingenieurwesen, tätig für die Kreativszene.",
-      "info.2": "Ich komme aus der Szene: Als Baroć lege ich seit 2019 auf und produziere Musik, ich lebe also die Kultur, für die ich produziere. Mit KOF Project habe ich 300+ Artists kuratiert und betreut und Brand-Kollaborationen mit Pernod Ricard, Soho House Istanbul und Grand Hyatt umgesetzt. In der Produktion habe ich an Kurzfilmen, Kampagnen und Musikvideos gearbeitet, darunter ein preisgekrönter Kurzfilm.",
-      "info.3": "Mit mir arbeiten heißt: Produktion von jemandem, der mitten in der Kultur steht, mit der Struktur eines Producers, der liefert. Jetzt in Berlin, mit demselben Ansatz für neue Städte, Partner und Kontexte.",
+      "info.1": "Creative Producer & Projektmanager mit Hintergrund im Wirtschaftsingenieurwesen, für Musik- und Kulturprojekte.",
+      "info.2": "Ich komme aus der Szene: Als Baroć lege ich seit 2019 auf und produziere Musik. Mit KOF Project habe ich 300+ Artists kuratiert und betreut und Brand-Kollaborationen mit Pernod Ricard, Soho House Istanbul und Grand Hyatt umgesetzt. In der Produktion habe ich an Kurzfilmen, Kampagnen und Musikvideos gearbeitet, darunter ein preisgekrönter Kurzfilm.",
+      "info.3": "Jetzt in Berlin produziere ich Events, Filme und Kampagnen für Marken, Venues und Artists, die es richtig gemacht haben wollen.",
       "info.services": "Leistungen",
       "cv.lbl": "CV", "cv.download": "CV herunterladen (PDF)", "cv.exp": "Erfahrung", "cv.skills": "Leistungen", "cv.awards": "Preise & Auswahl", "cv.clients": "Marken & Partner", "cv.lang": "Sprachen", "cv.tools": "Tools", "cv.music": "Musik", "cv.contact": "Kontakt",
       "contact.lbl": "Für Projekte und Anfragen", "contact.copy": "Adresse kopieren", "contact.copied": "Kopiert", "contact.time": "Berlin",

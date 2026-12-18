@@ -9,9 +9,9 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Baran Davutoğlu — Creative Producer &amp; Project Manager, Berlin">
 <meta property="og:description" content="Berlin-based creative producer & project manager. From concept to final delivery.">
-<meta property="og:image" content="assets/img/portrait-glasses.jpg">
+<meta property="og:image" content="https://barandavutoglu.de/assets/img/portrait-glasses.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="assets/fonts/SpaceMono-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/SchibstedGrotesk-normal-400-900-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/InterTight-normal-300-800-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/fonts.css">
 <link rel="stylesheet" href="assets/css/style.css">
@@ -28,7 +28,7 @@
 
 <div class="layout">
 
-<!-- ================= SIDEBAR ================= -->
+
 <aside class="side" id="side">
   <div class="side__top">
     <a class="side__name" href="#top">Baran Davutoğlu</a>
@@ -65,18 +65,18 @@
   </div>
 </aside>
 
-<!-- ================= MAIN ================= -->
+
 <main class="main">
 
   <section class="intro" id="top" aria-label="Intro">
-    <!-- sticker: the studio cats on the turntable, top-right -->
+    
     <img class="cats" src="assets/img/cats.png" width="640" height="426" decoding="async" alt="Two cats lounging on a turntable — tap them" role="button" tabindex="0">
 
     <div class="intro__text">
       <p class="tw" data-i18n="intro.1">Hey, it’s Baran, a Berlin-based</p>
       <div class="intro__roles">
         <p class="tw intro__role intro__role--a" data-i18n="intro.2">Creative Producer</p>
-        <!-- crossfader between the roles: it drifts on its own and can be played; its position sets each role's weight -->
+        
         <div class="xfader" role="slider" tabindex="0" aria-label="Crossfader" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0" aria-valuetext="centre">
           <span class="xfader__lbl" aria-hidden="true">A</span>
           <span class="xfader__track" aria-hidden="true"><span class="xfader__slot"></span><span class="xfader__knob"></span></span>
@@ -90,7 +90,7 @@
     </div>
     <a class="intro__down" href="#info" aria-label="Scroll down">↓</a>
 
-    <!-- a small wine record drifts around; tap it for a track -->
+    
     <div class="vinyl" id="vinyl">
       <button class="vinyl__disc" type="button" aria-expanded="false" aria-controls="vinyl-card" data-i18n-aria="vinyl.aria">
         <svg viewBox="0 0 100 100" aria-hidden="true">
@@ -118,7 +118,7 @@
     </div>
   </section>
 
-  <!-- INFO -->
+  
   <section class="sec info" id="info" aria-labelledby="info-h">
     <div class="info__grid">
       <figure class="info__img" data-clip>
@@ -137,12 +137,12 @@
     </div>
   </section>
 
-  <!-- NOW -->
+  
   <section class="sec now" id="now" aria-labelledby="now-h">
     <div class="now__grid">
       <div class="now__text">
         <p class="lbl" data-reveal><b class="dot" aria-hidden="true"></b><span data-i18n="now.lbl">Now — Berlin</span></p>
-        <h2 id="now-h" class="h" data-reveal>What Tempo?</h2>
+        <h2 id="now-h" class="wt-mark" data-reveal aria-label="What Tempo?"><span aria-hidden="true"><span style="--w:62;--g:220">W</span><span style="--w:69;--g:296">h</span><span style="--w:76;--g:371">a</span><span style="--w:83;--g:447">t</span><span class="wt-mark__sp"> </span><span style="--w:90;--g:522">T</span><span style="--w:97;--g:598">e</span><span style="--w:104;--g:673">m</span><span style="--w:111;--g:749">p</span><span style="--w:118;--g:824">o</span><span style="--w:125;--g:900">?</span></span></h2>
         <p class="now__ep" data-reveal></p>
         <p data-reveal><span class="tag js-now-status"></span></p>
         <p class="lead lead--s" data-reveal data-i18n="now.text"></p>
@@ -164,7 +164,7 @@
     </div>
   </section>
 
-  <!-- KOF -->
+  
   <section class="sec kof" id="kof" aria-labelledby="kof-h">
     <header class="head" data-reveal>
       <h2 id="kof-h" class="h kof-h"><span class="kof-logo" role="img" aria-label="KOF"></span><span>Project</span></h2>
@@ -196,7 +196,7 @@
     </p>
   </section>
 
-  <!-- WORK -->
+  
   <section class="sec work" id="work" aria-labelledby="work-h">
     <header class="work__head">
       <button type="button" class="reel-btn js-reel" data-reveal><span class="reel-btn__dot" aria-hidden="true">▶</span><span data-i18n="work.reel">Showreel</span></button>
@@ -205,7 +205,7 @@
     <div class="works" id="works"></div>
   </section>
 
-  <!-- CV -->
+  
   <section class="sec cv" id="cv" aria-labelledby="cv-h">
     <header class="head head--row" data-reveal>
       <h2 id="cv-h" class="h" data-i18n="cv.lbl">CV</h2>
@@ -255,7 +255,7 @@
     </article>
   </section>
 
-  <!-- CONTACT -->
+  
   <footer class="sec contact" id="contact">
     <p class="lbl" data-reveal data-i18n="contact.lbl">For projects and requests</p>
     <a class="js-email contact__big" href="#" data-fit-email data-reveal>email</a>
@@ -276,7 +276,7 @@
 </main>
 </div>
 
-<!-- ================= PROJECT VIEW ================= -->
+
 <div class="reel" id="reel" role="dialog" aria-modal="true" aria-label="Showreel" hidden>
   <button type="button" class="reel__close js-reel-close"><span data-i18n="p.close">Close</span> ✕</button>
   <video class="reel__video" controls playsinline preload="none" poster="media/showreel/poster.jpg"></video>
@@ -308,7 +308,7 @@
   </div>
 </div>
 
-<!-- ================= LEGAL ================= -->
+
 <dialog class="legal" id="legal" aria-labelledby="legal-h">
   <div class="legal__in">
     <h2 id="legal-h" class="h"></h2>
