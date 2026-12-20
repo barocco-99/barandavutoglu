@@ -42,11 +42,11 @@
     <p class="side__role">Creative Producer<br><span>Berlin</span></p>
 
     <nav class="side__nav" aria-label="Main">
+      <a class="nv" href="#work"><i aria-hidden="true">→</i><span data-i18n="nav.work">Work</span></a>
+      <ul class="side__works" id="side-works"></ul>
       <a class="nv" href="#info"><i aria-hidden="true">→</i><span data-i18n="nav.info">Info</span></a>
       <a class="nv" href="#now"><i aria-hidden="true">→</i><span data-i18n="nav.now">Now</span><em class="nv__tag">What Tempo?</em></a>
       <a class="nv" href="#kof"><i aria-hidden="true">→</i><span data-i18n="nav.kof">KOF Project</span></a>
-      <a class="nv" href="#work"><i aria-hidden="true">→</i><span data-i18n="nav.work">Work</span></a>
-      <ul class="side__works" id="side-works"></ul>
       <a class="nv" href="#cv"><i aria-hidden="true">→</i><span data-i18n="nav.cv">CV</span></a>
       <a class="nv" href="#contact"><i aria-hidden="true">→</i><span data-i18n="nav.contact">Contact</span></a>
     </nav>
@@ -119,6 +119,15 @@
         </span>
       </div>
     </div>
+  </section>
+
+  
+  <section class="sec work" id="work" aria-labelledby="work-h">
+    <header class="work__head">
+      <button type="button" class="reel-btn js-reel" data-reveal><span class="reel-btn__dot" aria-hidden="true">▶</span><span data-i18n="work.reel">Showreel</span></button>
+      <h2 id="work-h" class="h work__h" data-reveal><span data-i18n="work.title">Works</span><sup class="work__n">12</sup></h2>
+    </header>
+    <div class="works" id="works"></div>
   </section>
 
   
@@ -208,15 +217,6 @@
   </section>
 
   
-  <section class="sec work" id="work" aria-labelledby="work-h">
-    <header class="work__head">
-      <button type="button" class="reel-btn js-reel" data-reveal><span class="reel-btn__dot" aria-hidden="true">▶</span><span data-i18n="work.reel">Showreel</span></button>
-      <h2 id="work-h" class="h work__h" data-reveal><span data-i18n="work.title">Works</span><sup class="work__n">12</sup></h2>
-    </header>
-    <div class="works" id="works"></div>
-  </section>
-
-  
   <section class="sec cv" id="cv" aria-labelledby="cv-h">
     <header class="head head--row" data-reveal>
       <h2 id="cv-h" class="h" data-i18n="cv.lbl">CV</h2>
@@ -270,6 +270,7 @@
   <footer class="sec contact" id="contact">
     <p class="lbl" data-reveal data-i18n="contact.lbl">For projects and requests</p>
     <a class="js-email contact__big" href="#" data-fit-email data-reveal>email</a>
+    <a class="contact__tel" href="tel:+4917614583743" data-reveal>+49 176 145 837 43</a>
     <div class="contact__row" data-reveal>
       <button type="button" class="btn js-copy"><span data-i18n="contact.copy">Copy address</span></button>
       <ul class="contact__links" id="links"></ul>

@@ -38,7 +38,7 @@ window.SITE = {
         en: "Documentary on a special programme by LC Waikiki supporting children in the earthquake-affected Hatay region through sport.",
         de: "Dokumentarfilm über ein Sonderprogramm von LC Waikiki, das Kinder in der vom Erdbeben betroffenen Region Hatay durch Sport unterstützt."
       },
-      facts: [["Producer", "FOK Productions"], ["Client", "LC Waikiki"], ["Region", "Hatay"], ["Programme", "€70K+"]],
+      facts: [["Producer", "FOK Productions"], ["Client", "LC Waikiki"], ["Region", "Hatay"], ["Programme budget", "€70K+"]],
       tone: ["#ede7e3", "#b07d86", "#e9dcc6"],
       video: { poster: "media/lifeline/poster.jpg", preview: "media/lifeline/preview.mp4", src: "media/lifeline/full.mp4" }
     },
@@ -50,7 +50,7 @@ window.SITE = {
         en: "Pre- and post-production and locations for the music video.",
         de: "Pre- und Postproduktion sowie Locations für das Musikvideo."
       },
-      facts: [["Producer", "FOK Productions"], ["Artist", "Ozan Tekin"], ["Views", "10K+"]],
+      facts: [["Producer", "FOK Productions"], ["Artist", "Ozan Tekin"]],
       tone: ["#ece4e1", "#7d3a45", "#e7cdb7"],
       video: { poster: "media/ozan-tekin/poster.jpg", preview: "media/ozan-tekin/preview.mp4", src: "media/ozan-tekin/full.mp4" }
     },
@@ -59,10 +59,10 @@ window.SITE = {
       type: { en: "Music video", de: "Musikvideo" },
       role: "Executive Producer",
       text: {
-        en: "Music video for Cavlas, a rock band from Istanbul. Executive Producer, from concept to delivery on a €5K budget.",
-        de: "Musikvideo für Cavlas, eine Rockband aus Istanbul. Executive Producer, vom Konzept bis zur Abgabe, mit einem Budget von 5.000 €."
+        en: "Music video for Cavlas, a rock band from Istanbul. Executive Producer, from concept to delivery.",
+        de: "Musikvideo für Cavlas, eine Rockband aus Istanbul. Executive Producer, vom Konzept bis zur Abgabe."
       },
-      facts: [["Artist", "Cavlas — rock band, Istanbul"], ["Budget", "€5K"]],
+      facts: [["Artist", "Cavlas — rock band, Istanbul"]],
       tone: ["#ebe4e2", "#8a3a44", "#d9cfc6"],
       video: { poster: "media/cavlas/poster.jpg", preview: "media/cavlas/preview.mp4", src: "media/cavlas/full.mp4" }
     },
@@ -146,7 +146,6 @@ window.SITE = {
         en: "A one-minute short about the effects of the earthquake. Written, produced and directed; submitted to festivals.",
         de: "Ein einminütiger Kurzfilm über die Folgen des Erdbebens. Geschrieben, produziert und inszeniert; bei Festivals eingereicht."
       },
-      facts: [["Status", "Festival submission"]],
       tone: ["#e9e5e5", "#8f6b72", "#dfd0c9"],
       video: { poster: "media/broken-reflections/poster.jpg", preview: "media/broken-reflections/preview.mp4", src: "media/broken-reflections/full.mp4" }
     },
@@ -270,13 +269,13 @@ window.SITE = {
         de: "Produktionen von Anfang bis Ende geleitet: Kurzfilm, Dokumentarfilm, Werbung, Musikvideos und digitale Inhalte, vom ersten Briefing bis zur finalen Abgabe.",
         points: {
           en: [
-            "Managed budgets up to €70K+ (Lifeline, documentary programme for LC Waikiki) and €30K+ (Ben-gi, award-winning short film)",
+            "Managed a €30K+ budget on Ben-gi (award-winning short film) and produced within Lifeline, LC Waikiki’s €70K+ documentary programme",
             "Wrote the proposals, treatments and cost estimates behind agency pitches, mostly with Planner.Co, for Adidas, Philips, Decathlon and Mubi × Tuborg",
             "Built and led a freelance crew for each production; owned schedule, logistics and on-set decisions",
             "Single point of contact for agencies and clients from first call to final cut; Executive Producer on the Cavlas music video"
           ],
           de: [
-            "Budgets bis €70K+ (Lifeline, Dokumentarprogramm für LC Waikiki) und €30K+ (Ben-gi, preisgekrönter Kurzfilm) verantwortet",
+            "Budget von über 30.000 € bei Ben-gi (preisgekrönter Kurzfilm) verantwortet und innerhalb von Lifeline produziert, dem Dokumentarprogramm von LC Waikiki mit über 70.000 €",
             "Angebote, Treatments und Kalkulationen für Agentur-Pitches erstellt, meist mit Planner.Co, für Adidas, Philips, Decathlon und Mubi × Tuborg",
             "Für jede Produktion eine Freelance-Crew zusammengestellt und geführt; verantwortlich für Zeitplan, Logistik und Entscheidungen am Set",
             "Zentraler Ansprechpartner für Agenturen und Kunden vom ersten Call bis zum finalen Schnitt; Executive Producer beim Musikvideo von Cavlas"

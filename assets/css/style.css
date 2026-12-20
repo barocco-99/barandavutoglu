@@ -723,3 +723,5 @@ a.sheet__tab:hover { background: var(--sheet); text-decoration: underline; text-
 .tag.is-past { background: none; color: var(--muted); box-shadow: inset 0 0 0 1px var(--line); }
 @media (min-width: 901px) { .contact__big { font-size: clamp(28px, 3.6vw, 60px); } }
 .vinyl-arrow circle { fill: var(--wine); }
+.contact__tel { display: inline-block; margin-top: 14px; color: var(--ink); font-size: clamp(18px, 1.8vw, 26px); font-weight: 600; transition: color .3s; }
+.contact__tel:hover { color: var(--wine); }
