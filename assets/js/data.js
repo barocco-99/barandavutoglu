@@ -333,6 +333,7 @@ window.SITE = {
       { a: "Gabriels", t: "Remember Me (Discomack Edit)", q: "Discomack Gabriels Remember Me" },
       { a: "Sounds of Blackness", t: "Soul Holiday (Discomack Edit)", q: "Discomack Sounds of Blackness Soul Holiday" },
       { a: "DjeuhDjoah & Lieutenant Nicholson", t: "Tout le monde" },
+      { a: "Fontaines D.C.", t: "A Hero’s Death" },
       { a: "Gaudi + Savona", t: "Chan Chan In Dub (ft. Buena Vista Social Club)" },
       { a: "Genesis Owusu", t: "Waitin’ On Ya" },
       { a: "Girma Bèyènè & Akalé Wubé", t: "Bèmèlkesh Aydèlèm" },
