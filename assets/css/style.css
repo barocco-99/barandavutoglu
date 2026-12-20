@@ -712,9 +712,10 @@ a.sheet__tab:hover { background: var(--sheet); text-decoration: underline; text-
 .kof__top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: start; margin-bottom: clamp(50px, 8vh, 90px); }
 .kof__text .lead { margin-bottom: clamp(36px, 6vh, 64px); }
 .kof__text .stats { margin-bottom: 0; }
-.kof__img { margin: 0; }
+.kof__img { margin: 0; position: relative; }
 .kof__img img { display: block; width: 100%; max-width: 420px; height: auto; margin-left: auto; border-radius: 3px; }
 @media (min-width: 901px) { .kof__img { position: sticky; top: clamp(24px, 5vh, 56px); } }
 @media (max-width: 900px) { .kof__top { grid-template-columns: 1fr; } .kof__img img { max-width: 360px; margin-left: 0; } }
 .kof__text .stats { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
 .kof__text .stats > li:nth-child(odd) { border-left: 0 !important; padding-left: 0 !important; }
+.side__cats.is-shoot { animation: catsKick .5s var(--ease); }

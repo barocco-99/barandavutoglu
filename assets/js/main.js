@@ -554,19 +554,20 @@
       const NS = "http://www.w3.org/2000/svg";
       let busy = false;
       const ease = { out: (t) => 1 - Math.pow(1 - t, 3), io: (t) => (t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2) };
+      let src = cats;
       const fish = () => {
         if (busy) return;
         if (reduce) { show(); return; }
         busy = true; paused = true;
         if (!card.hidden) hide();
-        const ir = intro.getBoundingClientRect(), cr = cats.getBoundingClientRect(), r = S0 / 2;
+        const ir = intro.getBoundingClientRect(), cr = src.getBoundingClientRect(), r = S0 / 2;
         const sx = cr.left - ir.left + cr.width * .3, sy = cr.bottom - ir.top - 14;
         const svg = document.createElementNS(NS, "svg"); svg.setAttribute("class", "vinyl-arrow"); svg.setAttribute("aria-hidden", "true");
         const line = document.createElementNS(NS, "path"); line.setAttribute("class", "fish-line");
         const hook = document.createElementNS(NS, "g"); hook.setAttribute("class", "fish-hook");
         hook.innerHTML = '<circle cx="0" cy="0" r="2.2"/><path d="M0 2 V12 a5 5 0 1 1 -9 3 l2.5 -2.2"/>';
         svg.append(line, hook); intro.append(svg);
-        cats.classList.remove("is-shoot"); void cats.offsetWidth; cats.classList.add("is-shoot");
+        src.classList.remove("is-shoot"); void src.offsetWidth; src.classList.add("is-shoot");
         const target = () => ({ x: x + r, y: y + r * .45 });
         const draw = (tx, ty, sag, swing) => {
           const mx = (sx + tx) / 2, my = (sy + ty) / 2 + sag;
@@ -607,7 +608,13 @@
         };
         requestAnimationFrame(frame);
       };
-      cats.addEventListener("click", fish);
+      cats.addEventListener("click", () => { src = cats; fish(); });
+
+      const barCats = $(".side__cats");
+      if (barCats) barCats.addEventListener("click", (e) => {
+        if (getComputedStyle(cats).display !== "none" || intro.getBoundingClientRect().bottom < innerHeight * .6) return;
+        e.preventDefault(); e.stopPropagation(); src = barCats; fish();
+      }, true);
       cats.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); fish(); } });
     }
     $(".vinyl__next", card).addEventListener("click", show);
