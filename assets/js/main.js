@@ -608,14 +608,14 @@
         };
         requestAnimationFrame(frame);
       };
-      cats.addEventListener("click", () => { src = cats; fish(); });
+      cats.addEventListener("click", (e) => { e.stopPropagation(); src = cats; fish(); });
 
       const barCats = $(".side__cats");
       if (barCats) barCats.addEventListener("click", (e) => {
         if (getComputedStyle(cats).display !== "none" || intro.getBoundingClientRect().bottom < innerHeight * .6) return;
         e.preventDefault(); e.stopPropagation(); src = barCats; fish();
       }, true);
-      cats.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); fish(); } });
+      cats.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); src = cats; fish(); } });
     }
     $(".vinyl__next", card).addEventListener("click", show);
     document.addEventListener("click", (e) => { if (!card.hidden && !v.contains(e.target)) hide(); });
