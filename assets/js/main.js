@@ -459,6 +459,33 @@
     if (location.hash === "#showreel") { history.replaceState(null, "", "#work"); setTimeout(() => show(), 300); }
   }
 
+  function initRadio() {
+    const STREAM = "https://radiomeuh.ice.infomaniak.ch/radiomeuh-128.mp3";
+    const tag = $(".radio-tag"), cats = [$(".cats"), $(".side__cats")].filter(Boolean);
+    if (!tag || !cats.length) return;
+    let audio = null, on = false;
+    const set = (v) => {
+      on = v;
+      document.documentElement.classList.toggle("radio-on", on);
+      tag.hidden = !on;
+      cats.forEach((c) => c.setAttribute("aria-pressed", String(on)));
+    };
+    const stop = () => { if (audio) { audio.pause(); audio.removeAttribute("src"); audio.load(); audio = null; } set(false); };
+    const start = () => {
+      audio = new Audio(STREAM + "?t=" + Date.now());
+      audio.preload = "none";
+      audio.addEventListener("error", stop);
+      audio.play().catch(stop);
+      set(true);
+    };
+    const toggle = (e) => { if (e) { e.preventDefault(); e.stopPropagation(); } on ? stop() : start(); };
+    cats.forEach((c) => {
+      c.addEventListener("click", toggle);
+      c.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") toggle(e); });
+    });
+    tag.addEventListener("click", toggle);
+  }
+
   function initVinyl() {
     const v = $("#vinyl"), intro = $(".intro");
     if (!v || !S.vinyl) return;
@@ -549,67 +576,6 @@
     const hide = () => { card.hidden = true; v.classList.remove("is-open"); disc.setAttribute("aria-expanded", "false"); paused = false; };
     disc.addEventListener("click", show);
 
-    const cats = $(".cats");
-    if (cats) {
-      const NS = "http://www.w3.org/2000/svg";
-      let busy = false;
-      const ease = { out: (t) => 1 - Math.pow(1 - t, 3), io: (t) => (t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2) };
-      const fish = () => {
-        if (busy) return;
-        if (reduce) { show(); return; }
-        busy = true; paused = true;
-        if (!card.hidden) hide();
-        const ir = intro.getBoundingClientRect(), cr = cats.getBoundingClientRect(), r = S0 / 2;
-        const sx = cr.left - ir.left + cr.width * .3, sy = cr.bottom - ir.top - 14;
-        const svg = document.createElementNS(NS, "svg"); svg.setAttribute("class", "vinyl-arrow"); svg.setAttribute("aria-hidden", "true");
-        const line = document.createElementNS(NS, "path"); line.setAttribute("class", "fish-line");
-        const hook = document.createElementNS(NS, "g"); hook.setAttribute("class", "fish-hook");
-        hook.innerHTML = '<circle cx="0" cy="0" r="2.2"/><path d="M0 2 V12 a5 5 0 1 1 -9 3 l2.5 -2.2"/>';
-        svg.append(line, hook); intro.append(svg);
-        cats.classList.remove("is-shoot"); void cats.offsetWidth; cats.classList.add("is-shoot");
-        const target = () => ({ x: x + r, y: y + r * .45 });
-        const draw = (tx, ty, sag, swing) => {
-          const mx = (sx + tx) / 2, my = (sy + ty) / 2 + sag;
-          line.setAttribute("d", `M${sx},${sy} Q${mx},${my} ${tx},${ty}`);
-          hook.setAttribute("transform", `translate(${tx},${ty}) rotate(${swing})`);
-        };
-        const T0 = target(), cx = (sx + T0.x) / 2, cy = Math.min(sy, T0.y) - 140;
-        const t0 = performance.now(), CAST = 750, BITE = 260, REEL = 950, LET = 450;
-        const startX = x, startY = y, pull = .32;
-        const frame = (now) => {
-          const e = now - t0;
-          if (e < CAST) {
-            const k = ease.out(e / CAST), u = 1 - k;
-            const T = target();
-            const hx = u * u * sx + 2 * u * k * cx + k * k * T.x, hy = u * u * sy + 2 * u * k * cy + k * k * T.y;
-            draw(hx, hy, 40 * (1 - k) + 18, Math.sin(e / 70) * 25 * (1 - k));
-          } else if (e < CAST + BITE) {
-            if (!v.classList.contains("is-hit")) v.classList.add("is-hit");
-            const k = (e - CAST) / BITE, T = target();
-            draw(T.x, T.y, 18 * (1 - k), Math.sin(e / 40) * 8 * (1 - k));
-          } else if (e < CAST + BITE + REEL) {
-            const k = ease.io((e - CAST - BITE) / REEL);
-            const ex = startX + (sx - r - startX) * pull, ey = startY + (sy - r - startY) * pull;
-            x = Math.max(16, Math.min(W - S0 - 16, startX + (ex - startX) * k));
-            y = Math.max(16, Math.min(H - S0 - 30, startY + (ey - startY) * k));
-            place();
-            const T = target(); draw(T.x, T.y, 0, 0);
-          } else if (e < CAST + BITE + REEL + LET) {
-            const k = ease.out((e - CAST - BITE - REEL) / LET), T = target();
-            draw(T.x + (sx - T.x) * k * .25, T.y - 40 * k, 10 * k, -20 * k);
-            svg.style.opacity = String(1 - k);
-          } else {
-            svg.remove(); v.classList.remove("is-hit"); busy = false;
-            show();
-            return;
-          }
-          requestAnimationFrame(frame);
-        };
-        requestAnimationFrame(frame);
-      };
-      cats.addEventListener("click", fish);
-      cats.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); fish(); } });
-    }
     $(".vinyl__next", card).addEventListener("click", show);
     document.addEventListener("click", (e) => { if (!card.hidden && !v.contains(e.target)) hide(); });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !card.hidden) { hide(); disc.focus(); } });
@@ -675,6 +641,7 @@
   initLegal();
   initEvents();
   initVinyl();
+  initRadio();
   initFader();
   initReel();
   initWtClip();
