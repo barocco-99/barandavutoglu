@@ -284,16 +284,16 @@ window.SITE = {
         },
         projects: ["Ben-gi", "Lifeline", "Ozan Tekin — “Life Blooms In Concrete”", "Mubi × Tuborg", "Nivogo", "Philips", "Adidas × Beşiktaş", "Barbie × Toyzz Shop", "Decathlon", "Doğruluk Payı — “How to Calculate Unemployment?”", "Denebunu Awards"] },
       { years: "2019 — 2021", title: "Geometric Event Solutions", role: { en: "Project Manager", de: "Projektmanager" }, place: "Istanbul",
-        en: "Owned brand events and campaigns from marketing plan to post-event report.",
-        de: "Brand-Events und Kampagnen verantwortet, vom Marketingplan bis zum Abschlussbericht.",
+        en: "Owned brand events, campaigns and on-site artwork applications, from plan to post-event report.",
+        de: "Brand-Events, Kampagnen und Kunstumsetzungen vor Ort verantwortet, vom Plan bis zum Abschlussbericht.",
         points: {
           en: [
-            "Ran brand activations and campaigns for clients including Nike, from plan and budget to on-site delivery",
+            "Applied artists’ drawings to floors and surfaces on site, from technical plan and materials to the finished piece",
             "Briefed and managed art directors and designers to brand guidelines and deadline",
             "Led post-event reviews with clients and turned the results into the next brief"
           ],
           de: [
-            "Brand-Aktivierungen und Kampagnen für Kunden wie Nike umgesetzt, von Plan und Budget bis zur Umsetzung vor Ort",
+            "Zeichnungen von Künstlern vor Ort auf Böden und Flächen übertragen, von technischer Planung und Material bis zum fertigen Werk",
             "Art Direction und Design-Dienstleister nach Briefing, Markenrichtlinien und Deadline gesteuert",
             "Nachbereitung mit Kunden geleitet und die Ergebnisse in das nächste Briefing überführt"
           ]
