@@ -681,6 +681,7 @@
   initSide();
   initLegal();
   initEvents();
+  $$(".js-year").forEach((e) => { e.textContent = String(new Date().getFullYear()); });
   initVinyl();
   initFader();
   initReel();
